@@ -1,0 +1,25 @@
+h1.title {
+  color: red;
+  font-size: 100px;
+}
+h1.title-description {
+  color: blue;
+}
+
+.sbt-button {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.isaac-button {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

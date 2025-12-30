@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <script src="./js/listing.js"></script>
+  <link href="./css/listing.css" type="text/css" rel="stylesheet" />
+  <script>
+    function notifyIsaac() {
+      console.log("Hello Isaac!");
+      alert("Hello Isaac!");
+    }
+  </script>
+
+  <body>
+    <h1 class="title">Listing Page - Using Fruits</h1>
+    <div>
+      <h1 class="title-description">
+        This is a listing of fruits using ul and ol tags.
+      </h1>
+
+      <div>
+        <h3>Unordered List</h3>
+        <ul>
+          <li>Apple</li>
+          <li>Banana</li>
+          <li>Cherry</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Ordered List</h3>
+        <ol>
+          <li>Apple</li>
+          <li>Banana</li>
+          <li>Cherry</li>
+        </ol>
+      </div>
+
+      <button class="sbt-button" onclick="{{alertMessage()}}">Click Me</button>
+      <button class="isaac-button" onclick="{{notifyIsaac()}}">
+        Notify Isaac
+      </button>
+
+      <button class="isaac-button" onclick="{{increment()}}">Increment</button>
+    </div>
+  </body>
+</html>
